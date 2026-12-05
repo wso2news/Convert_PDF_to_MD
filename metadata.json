@@ -1,0 +1,6 @@
+{
+  "name": "FolioMD",
+  "description": "Convierte archivos PDF a Markdown limpio directamente en tu navegador, sin instalar programas ni subir documentos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
